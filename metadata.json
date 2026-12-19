@@ -1,0 +1,6 @@
+{
+  "name": "Gamer News",
+  "description": "Notícias de videogames, lançamentos, atualizações, central de jogos gratuitos por tempo limitado ou permanentes, busca avançada, favoritos e notificações.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

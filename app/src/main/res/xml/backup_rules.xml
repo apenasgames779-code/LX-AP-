@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <exclude domain="file" path="datastore/gamer_news_secure_accounts.preferences_pb" />
+    <exclude domain="file" path="datastore/gamer_news_support_config.preferences_pb" />
+</full-backup-content>
